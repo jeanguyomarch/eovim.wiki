@@ -1,6 +1,6 @@
 Eovim controls the [autocmd](http://vimdoc.sourceforge.net/htmldoc/autocmd.html) group named `Eovim`. It sends `User` autocommands with the following flags:
 
-- `EovimRead`: called when Eovim's GUI is fully attached to neovim
+- `EovimReady`: called when Eovim's GUI is fully attached to neovim
 - `EovimCapsLockOn`: called when the CapsLock are enabled
 - `EovimCapsLockOff`: called when the CapsLock are disabled
 
