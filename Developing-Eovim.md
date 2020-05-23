@@ -11,4 +11,10 @@ directory):
 ```bash
 env EOVIM_IN_TREE=1 EINA_LOG_BACKTRACE=0 EINA_LOG_LEVELS="eovim:3" ./eovim
 ```
+
+## Useful Links
+
+- [Neovim API](https://neovim.io/doc/user/api.html)
+- [Neovim Externalized UI](https://neovim.io/doc/user/ui.html)
+
 [1]: https://www.enlightenment.org
