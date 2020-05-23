@@ -7,16 +7,15 @@ Eovim controls the [autocmd](http://vimdoc.sourceforge.net/htmldoc/autocmd.html)
 To call your code, write something like this in your `init.vim` file:
 
 ```vim
-function! GuiSetup()
-  " Set the font to "Fira Code" with size 13.
-  set guifont=Fira\ Code:13
+function! DoSomething()
+  " Write your code here
 endfunction
 
 augroup Eovim
    autocmd!
-   autocmd User EovimReady call GuiSetup()
-   " autocmd User EovimCapsLockOn call DoSomething()
-   " autocmd User EovimCapsLockOff call DoSomething()
+   autocmd User EovimReady call DoSomething()
+   autocmd User EovimCapsLockOn call DoSomething()
+   autocmd User EovimCapsLockOff call DoSomething()
 augroup END
 ```
 
