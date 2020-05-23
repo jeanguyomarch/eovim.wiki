@@ -1,5 +1,3 @@
-# The guifont option
-
 Neovim provides the [guifont][1] option. The following syntax is understood by Eovim:
 
 ```vim
