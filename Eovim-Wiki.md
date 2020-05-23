@@ -1,3 +1,23 @@
+Welcome to Eovim's Wiki. On this page, you will find pointers to documentation that you are more likely to search for. Explore the pages on the right sidebar for more topics.
+
+
+# Configuration variables
+
+Eovim can be controlled through vimscript by the following variables (exhaustive list):
+
+- [`g:eovim_running`](../Vim-scripting)
+- [`g:eovim_theme_bell_enabled`](../Themes)
+- [`g:eovim_theme_react_to_key_presses`](../Themes)
+- [`g:eovim_theme_react_to_caps_lock`](../Themes)
+- [`g:eovim_ext_tabline`](../Externalized-UI)
+- [`g:eovim_ext_popupmenu`](../Externalized-UI)
+- [`g:eovim_ext_wildmenu`](../Externalized-UI)
+- [`g:eovim_ext_cmdline`](../Externalized-UI)
+- [`g:eovim_ext_linegrid`](../Externalized-UI)
+- [`g:eovim_ext_multigrid`](../Externalized-UI)
+
+
+
 # Dependencies
 
 As mentioned in the [README](https://github.com/jeanguyomarch/eovim/blob/master/README.md), you need the following dependencies to build and run eovim:
