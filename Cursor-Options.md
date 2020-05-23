@@ -1,4 +1,4 @@
-# Guicursor 
+
 Neovim provides the [guicursor][1] option to control the aspect, color and blink of the cursor.
 The following example of configuration provides a cursor that does not blink, and changes aspect when replacing or inserting.
 
