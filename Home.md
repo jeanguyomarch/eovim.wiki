@@ -13,7 +13,6 @@ Eovim can be controlled through vimscript by the following variables (exhaustive
 - [`g:eovim_ext_popupmenu`](Externalized-UI)
 - [`g:eovim_ext_wildmenu`](Externalized-UI)
 - [`g:eovim_ext_cmdline`](Externalized-UI)
-- [`g:eovim_ext_linegrid`](Externalized-UI)
 - [`g:eovim_ext_multigrid`](Externalized-UI)
 
 
