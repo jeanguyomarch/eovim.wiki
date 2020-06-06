@@ -1,5 +1,13 @@
 Welcome to Eovim's Wiki. On this page, you will find pointers to documentation that you are more likely to search for. Explore the pages on the right sidebar for more topics.
 
+# Features
+
+- [Ligatures](Ligatures-Support)
+- [Configurable Cursor](Cursor-Options)
+- [Configurable Font](Changing-the-Font)
+- [Configurable Line space](Line-Space)
+- [Externalized Widgets](Externalized-UI)
+
 
 # Configuration variables
 
