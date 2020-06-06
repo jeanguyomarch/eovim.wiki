@@ -4,21 +4,22 @@ The idea is that the OpenType font automatically use a single glyph to represent
 
 Eovim adds a nice addition to this feature: when you place the cursor on a glyph that was substituted, it forces the font engine to render the original characters are independent glyphs, so you can clearly see what you are editing.
 
-
-## Pre-requisites
-
-It is **the font** that does the work. So to have ligatures support, your font needs to provide the feature.
-You can't take a random font (e.g. Courier) and expect characters to be substituted.
-
-## Can this be turned off?
-
-No, because this is built-in in the font. If you don't like ligatures substitution, you have use a font that does not provide this feature.
-
 ## Demo
 
 The GIF below illustrates how Eovim handles this. Everything that happens here is *automatic*, there are no user input (except of course that the text being typed) to trigger ligatures substitution. Ligatures are replaced as you type. This is actually the font engine that does all the work. However, when you place the cursor on a substituted glyph, Eovim forces the font engine to display the original characters under the cursor. This allows the developer to clearly visualize what is currently being editing.
 
 [[img/ligatures.gif]]
+
+
+## How do I make this work?
+
+It is **the font** that does the work. So to have ligatures support, your font needs to provide the feature.
+You can't take a random font (e.g. Courier) and expect characters to be substituted.
+For instance, install [Fira Code][1], [make it effective](Changing-the-Font), and this should work out of the box.
+
+## Can this be turned off?
+
+No, because this is built-in in the font. If you don't like ligatures substitution, you have use a font that does not provide this feature.
 
 [1]: https://github.com/tonsky/FiraCode
 [2]: https://docs.microsoft.com/en-us/dotnet/framework/wpf/advanced/opentype-font-features
