@@ -17,9 +17,19 @@ It is **the font** that does the work. So to have ligatures support, your font n
 You can't take a random font (e.g. Courier) and expect characters to be substituted.
 For instance, install [Fira Code][1], [make it effective](Changing-the-Font), and this should work out of the box.
 
-## Can this be turned off?
+## Can ligatures be turned off?
 
 No, because this is built-in in the font. If you don't like ligatures substitution, you have use a font that does not provide this feature.
 
+
+## Can the cursor stop cutting ligatures?
+
+By default, when the cursor is above a ligature glyph, Eovim automatically inserts two [unicode invisible separators][3] in the text rendering area, which effectively breaks the ligature. Of course, these are **never** inserted in the document! This behavior can be turned off by setting `g:eovim_cursor_cuts_ligatures` to zero and re-starting eovim:
+
+```vim
+let g:eovim_cursor_cuts_ligatures = 0
+```
+
 [1]: https://github.com/tonsky/FiraCode
 [2]: https://docs.microsoft.com/en-us/dotnet/framework/wpf/advanced/opentype-font-features
+[3]: http://www.unicode-symbol.com/u/2063.html
