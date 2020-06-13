@@ -8,22 +8,15 @@ They are all *enabled by default*.
 Neovim can display terminal colors (e.g. 256-colors) as well as true colors (24-bits-colors).
 In Eovim, we chose to force the use of *true colors*. It is **not possible** to make neovim run in the *termcolors* mode.
 
-## Command-Line
+## Command-Line and wildmenu
 
-The command-line in neovim is the area where you enter commands. Eovim displays it when a strictly positive value is set for:
-
-```vim
-let g:eovim_ext_tabline = 1
-```
-
-
-## Wildmenu
-
-Wildmenu is the completion that appears when editing the command-line. Eovim displays it when a strictly positive value is set for:
+The command-line in neovim is the area where you enter commands. Eovim displays it and the associated wildmenu (completion that appears when editing the command-line) when a strictly positive value is set for:
 
 ```vim
-let g:eovim_ext_wildmenu = 1
+let g:eovim_ext_cmdline = 1
 ```
+
+Note that this enables popup completion as well (see below).
 
 
 ## Completion Popup
