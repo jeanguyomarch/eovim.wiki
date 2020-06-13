@@ -1,5 +1,7 @@
 # The height of a line changes when the cursor hovers it
 
+[[img/wave.gif]]
+
 If you experience something like this, then you have the following options:
 
 1. your font does not use [automatic ligatures replacement](Ligatures-Support) and then you should try to [disable ligatures splitting][1]. If this does not work, please [file a bug report](CONTRIBUTING.md).
