@@ -43,6 +43,24 @@ let g:eovim_theme_react_to_caps_lock = 1
 
 This is *enabled* by default in the theme `default`. 
 
+## Completion styles
+
+Although not directly defined in an edje file, you can customize the colors used by Eovim in the completion popup directly from vimscript. You can do this by setting the following variable (below is its default value):
+
+```vim
+let g:eovim_theme_completion_styles = {
+	\ 'default': 'font_weight=bold color=#ffffff',
+	\ 'm': 'color=#ff00ff',
+	\ 'v': 'color=#00ffff',
+	\ 'f': 'color=#ffff00',
+	\ 't': 'color=#0000ff',
+	\ 'd': 'color=#0000ff',
+	\}
+```
+
+The keys are related to [vim's complete items][5]. The `default` keys defines markup to be used to any `kind`. The other keys are style specific to a given kind value.
+All the values associated with keys presented above is [EFL markup][4].
+
 
 # Changing theme
 
@@ -55,3 +73,5 @@ to Eovim via the `--theme` option.
 [1]: http://www.enlightenment.org/docs/themes/start
 [2]: http://www.enlightenment.org/
 [3]: https://neovim.io/doc/user/ui.html
+[4]: http://www.enlightenment.org/_legacy_embed/evas_textblock_style_page.html
+[5]: https://neovim.io/doc/user/insert.html#complete-items
