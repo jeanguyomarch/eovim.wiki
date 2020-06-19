@@ -14,6 +14,8 @@ If you have whitespaces, you can prefix them with a backslash. That's a vim's co
 
 To make things a little more understandable let's take some examples with [Fira Code][2]. If you search in the font installed in your system, you may have something as follows. 
 
+[[/img/fonts.png]]
+
 In the image above, there are five variants of Fira Code. For all of them, the font name is the same: `Fira Code`. Assuming you want to use a font size of `14pt`, the following listing shows, line by line, how to select which font variant (from left to right):
 
 
