@@ -1,5 +1,8 @@
 Welcome to Eovim's Wiki. On this page, you will find pointers to documentation that you are more likely to search for. Explore the pages on the right sidebar for more topics.
 
+[[img/eovim.gif]]
+
+
 # Features
 
 - [Ligatures](Ligatures-Support)
