@@ -5,6 +5,7 @@ Welcome to Eovim's Wiki. On this page, you will find pointers to documentation t
 
 # Features
 
+- All configuration is through vimscript (`init.vim`).
 - [Ligatures](Ligatures-Support)
 - [Configurable Cursor](Cursor-Options)
 - [Configurable Font](Changing-the-Font)
