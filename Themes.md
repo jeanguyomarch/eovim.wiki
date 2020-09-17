@@ -68,10 +68,26 @@ Eovim currently ships with one theme, called `default`. If you happen to have wr
 to Eovim via the `--theme` option.
 
 
+# Writing your own theme
 
+Writing an [edje theme][1] requires some coding. You can try the EFL documentation:
+
+- [starting guide][1];
+- [a guided example][6];
+- [the edje programming guide][7].
+
+After you have some knowledge of the Edje theme language, you can starting digging into Eovim's default theme:
+- the main entry point, which is [`data/themes/default.edc`][8];
+- and more generally the various edje files in the [`data/themes/`][9] directory.
+
+Once your edje files are ready, you can provide the resulting compiled `.edj` file to Eovim via the `--theme` option.
 
 [1]: http://www.enlightenment.org/docs/themes/start
 [2]: http://www.enlightenment.org/
 [3]: https://neovim.io/doc/user/ui.html
 [4]: http://www.enlightenment.org/_legacy_embed/evas_textblock_style_page.html
 [5]: https://neovim.io/doc/user/insert.html#complete-items
+[6]: https://www.enlightenment.org/docs/themes/knob_example
+[7]: https://www.enlightenment.org/develop/legacy/program_guide/edje_pg
+[8]: https://github.com/jeanguyomarch/eovim/blob/master/data/themes/default.edc
+[9]: https://github.com/jeanguyomarch/eovim/tree/master/data/themes
