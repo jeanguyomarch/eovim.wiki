@@ -7,6 +7,7 @@ Welcome to Eovim's Wiki. On this page, you will find pointers to documentation t
 
 - All configuration is through vimscript (`init.vim`).
 - [Ligatures](Ligatures-Support)
+- [Animated Cursor](Animated-Cursor)
 - [Configurable Cursor](Cursor-Options)
 - [Configurable Font](Changing-the-Font)
 - [Configurable Line space](Line-Space)
