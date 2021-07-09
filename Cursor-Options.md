@@ -25,7 +25,7 @@ Eovim proposes cursor animations, similar to what [gnvim][2] proposes, with a fi
 
 Animations are turned on by default. This is configured through the `g:eovim_cursor_animated` variable. Animations are disabled if it is set to zero:
 
-```
+```vim
 " Disable cursor animations. All cursor animation related parameters are ignored
 let g:eovim_cursor_animated = 0
 
@@ -37,7 +37,7 @@ let g:eovim_cursor_animated = 1
 
 The animation duration is configured through the parameter `g:eovim_cursor_animation_duration`. It describes the time, in seconds, necessary for the cursor to move from one position to another. Cursor shapes are also animated. It is a floating-point value.
 
-```
+```vim
 let g:eovim_cursor_animation_duration = 0.05
 ```
 
@@ -45,7 +45,7 @@ let g:eovim_cursor_animation_duration = 0.05
 
 Animation can have several different animation styles. They are configured through the `g:eovim_cursor_animation_style` variable. 
 
-```
+```vim
 let g:eovim_cursor_animation_style = '<style>'
 ```
 
