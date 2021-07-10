@@ -25,6 +25,9 @@ Eovim can be controlled through vimscript by the following variables (exhaustive
 - [`g:eovim_ext_tabline`](Externalized-UI)
 - [`g:eovim_ext_popupmenu`](Externalized-UI)
 - [`g:eovim_ext_cmdline`](Externalized-UI)
+- [`g:eovim_cursor_animated`](Cursor-Options)
+- [`g:eovim_cursor_animation_duration`](Cursor-Options)
+- [`g:eovim_cursor_animation_style`](Cursor-Options)
 
 
 
